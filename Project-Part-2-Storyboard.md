@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F20T05/CriEngine/blob/master/docs/StoryBoard-Part-2.png)
+![](https://github.com/CMPUT301F20T05/CriEngine/blob/master/docs/Storyboard-Part-2.png)
