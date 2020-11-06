@@ -1,0 +1,1 @@
+See blank for a higher resolution image
